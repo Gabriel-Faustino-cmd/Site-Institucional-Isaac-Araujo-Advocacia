@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Artigos e publicações do Dr. Isaac Araújo e equipe sobre Direito Previdenciário. Orientações práticas sobre regras de transição, BPC/LOAS, perícias médicas e cálculos do INSS.">
+    <meta name="theme-color" content="#0B0F17">
+
+    <title>Artigos e Publicações | Isaac Araujo - Advocacia &amp; Assessoria Jurídica</title>
+    <link rel="shortcut icon" href="./assets/favicon-logo.png?v=2" type="image/png">
+    <link rel="icon" href="./assets/favicon-logo.png?v=2" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="./assets/favicon-logo.png?v=2"> <!-- PWA Manifest & Folha de Estilos Central -->
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="./styles.css">
+
+    <!-- Tipografia: Roboto e Poppins via Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Tela de Carregamento / Preloader com Logo -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-container">
+            <div class="preloader-ring"></div>
+            <img src="./assets/favicon-logo.png" alt="Isaac Araujo - Advocacia &amp; Assessoria Jurídica"
+                class="preloader-logo">
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- BARRA DE NAVEGAÇÃO INSTITUCIONAL           -->
+    <!-- ========================================== -->
+    <nav class="navbar" aria-label="Navegação Principal">
+        <div class="nav-container">
+            <a href="./index.html" class="nav-brand"
+                aria-label="Página Inicial - Isaac Araujo - Advocacia &amp; Assessoria Jurídica">
+                <img src="./assets/logo-img.jpg" alt="Isaac Araujo - Advocacia &amp; Assessoria Jurídica"
+                    class="nav-logo">
+            </a>
+
+            <!-- Botão Acessível para Menu Mobile -->
+            <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+                aria-label="Abrir menu de navegação">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+
+            <div id="nav-menu" class="nav-links">
+                <a href="./index.html" class="nav-link">Início</a>
+                <a href="./servicos.html" class="nav-link">Serviços</a>
+                <a href="./artigos.html" class="nav-link">Artigos</a>
+                <a href="./sobre.html" class="nav-link">Sobre</a>
+                <a href="#section-agendamento" class="btn-cta btn-nav">Agendar Consulta</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- CABEÇALHO DA PÁGINA (PAGE HEADER)          -->
+    <!-- ========================================== -->
+    <header class="page-header">
+        <div class="hero-overlay"></div>
+        <div class="container page-header-content">
+            <span class="hero-badge">Produção Intelectual e Informativos</span>
+            <h1 class="page-title">Artigos e Publicações Previdenciárias</h1>
+            <p class="page-subtitle">
+                Conteúdo técnico e atualizado para esclarecer suas dúvidas sobre aposentadorias, revisões, perícias e
+                benefícios do INSS.
+            </p>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========================================== -->
+        <!-- SEÇÃO 1: FILTROS E BARRA DE PESQUISA       -->
+        <!-- ========================================== -->
+        <section class="section-blog-filters" aria-label="Pesquisa e Filtros de Artigos">
+            <div class="container">
+                <!-- Campo de Pesquisa -->
+                <div class="search-bar-wrapper">
+                    <input type="search" id="blog-search" class="blog-search-input"
+                        placeholder="Pesquisar artigo por tema ou palavra-chave..."
+                        aria-label="Pesquisar artigos por palavra-chave">
+                </div>
+
+                <!-- Botões de Filtro Rápido (Pills) -->
+                <div class="filter-pills" role="toolbar" aria-label="Filtrar por categoria temática">
+                    <button type="button" class="btn-filter active" data-filter="all">Todos</button>
+                    <button type="button" class="btn-filter" data-filter="aposentadorias">Aposentadorias</button>
+                    <button type="button" class="btn-filter" data-filter="bpc-loas">BPC/LOAS</button>
+                    <button type="button" class="btn-filter" data-filter="auxilio-doenca">Auxílio-Doença</button>
+                    <button type="button" class="btn-filter" data-filter="pensao-morte">Pensão por Morte</button>
+                    <button type="button" class="btn-filter" data-filter="revisao-aposentadoria">Revisões</button>
+                    <button type="button" class="btn-filter"
+                        data-filter="planejamento-previdenciario">Planejamento</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SEÇÃO 2: GRADE DE ARTIGOS PUBLICADOS       -->
+        <!-- ========================================== -->
+        <section id="section-blog-list" class="section-assuntos">
+            <div class="container">
+                <div id="articles-grid" class="container-assuntos">
+
+                    <!-- Artigo 1: Planejamento Previdenciário -->
+                    <article class="service-card article-card" data-category="planejamento-previdenciario">
+                        <div class="article-thumb-wrapper">
+                            <img src="./assets/conheca-escritorio.png" alt="Planejamento Previdenciário em Jaú"
+                                class="article-thumb" loading="lazy">
+                            <span class="article-category-badge">Planejamento Previdenciário</span>
+                        </div>
+                        <div class="article-meta">
+                            <time datetime="2026-11-15">15 Nov 2026</time>
+                            <span class="meta-separator">•</span>
+                            <span class="reading-time">4 min de leitura</span>
+                        </div>
+                        <h3 class="service-title">Quando começar o planejamento da sua aposentadoria para não perder
+                            dinheiro</h3>
+                        <p class="service-summary">
+                            Descubra por que antecipar cálculos e auditorias do CNIS antes de completar a idade mínima
+                            pode evitar perdas irreparáveis no benefício final.
+                        </p>
+                        <a href="./artigo.html?id=quando-comecar-planejamento-aposentadoria" class="service-link">Ler
+                            artigo completo &rarr;</a>
+                    </article>
+
+                    <!-- Artigo 2: Aposentadorias -->
+                    <article class="service-card article-card" data-category="aposentadorias">
+                        <div class="article-thumb-wrapper">
+                            <img src="./assets/imagem-header22.jpg" alt="Regras de Transição de Aposentadoria"
+                                class="article-thumb" loading="lazy">
+                            <span class="article-category-badge">Aposentadorias</span>
+                        </div>
+                        <div class="article-meta">
+                            <time datetime="2026-11-10">10 Nov 2026</time>
+                            <span class="meta-separator">•</span>
+                            <span class="reading-time">6 min de leitura</span>
+                        </div>
+                        <h3 class="service-title">Regras de transição após a Reforma da Previdência: qual a mais
+                            vantajosa?</h3>
+                        <p class="service-summary">
+                            Um guia explicativo comparando a regra dos pontos, idade mínima progressiva e pedágios de
+                            50% e 100% para o segurado do INSS.
+                        </p>
+                        <a href="./artigo.html?id=regras-transicao-aposentadoria-mais-vantajosa"
+                            class="service-link">Ler artigo completo &rarr;</a>
+                    </article>
+
+                    <!-- Artigo 3: BPC/LOAS -->
+                    <article class="service-card article-card" data-category="bpc-loas">
+                        <div class="article-thumb-wrapper">
+                            <img src="./assets/conheca-lobby.png" alt="Requisitos e Laudos para BPC LOAS"
+                                class="article-thumb" loading="lazy">
+                            <span class="article-category-badge">BPC/LOAS</span>
+                        </div>
+                        <div class="article-meta">
+                            <time datetime="2026-11-04">04 Nov 2026</time>
+                            <span class="meta-separator">•</span>
+                            <span class="reading-time">5 min de leitura</span>
+                        </div>
+                        <h3 class="service-title">BPC/LOAS indeferido: principais motivos e como recorrer com sucesso
+                        </h3>
+                        <p class="service-summary">
+                            Entenda como despesas com medicamentos e laudos médicos bem elaborados podem comprovar a
+                            vulnerabilidade e reverter a negativa do INSS.
+                        </p>
+                        <a href="./artigo.html?id=bpc-loas-indeferido-como-recorrer" class="service-link">Ler artigo
+                            completo &rarr;</a>
+                    </article>
+
+                    <!-- Artigo 4: Auxílio-Doença -->
+                    <article class="service-card article-card" data-category="auxilio-doenca">
+                        <div class="article-thumb-wrapper">
+                            <img src="./assets/conheca-fachada.png" alt="Perícia Médica e Auxílio Incapacidade"
+                                class="article-thumb" loading="lazy">
+                            <span class="article-category-badge">Auxílio-Doença</span>
+                        </div>
+                        <div class="article-meta">
+                            <time datetime="2026-10-28">28 Out 2026</time>
+                            <span class="meta-separator">•</span>
+                            <span class="reading-time">5 min de leitura</span>
+                        </div>
+                        <h3 class="service-title">Perícia médica do INSS: documentos indispensáveis para não ter o
+                            auxílio negado</h3>
+                        <p class="service-summary">
+                            Como organizar relatórios do médico assistente, atestados com CID legível e exames
+                            complementares para comprovar sua incapacidade laborativa.
+                        </p>
+                        <a href="./artigo.html?id=pericia-medica-inss-documentos-indispensaveis"
+                            class="service-link">Ler artigo completo &rarr;</a>
+                    </article>
+
+                    <!-- Artigo 5: Revisões -->
+                    <article class="service-card article-card" data-category="revisao-aposentadoria">
+                        <div class="article-thumb-wrapper">
+                            <img src="./assets/conheca-escritorio.png" alt="Revisões de Benefícios e Atrasados"
+                                class="article-thumb" loading="lazy">
+                            <span class="article-category-badge">Revisões</span>
+                        </div>
+                        <div class="article-meta">
+                            <time datetime="2026-10-20">20 Out 2026</time>
+                            <span class="meta-separator">•</span>
+                            <span class="reading-time">7 min de leitura</span>
+                        </div>
+                        <h3 class="service-title">Revisão de aposentadoria: você pode ter direito a um valor mensal
+                            maior e atrasados</h3>
+                        <p class="service-summary">
+                            Casos em que períodos trabalhados com insalubridade, serviço militar ou tempo rural não
+                            foram computados adequadamente na concessão inicial.
+                        </p>
+                        <a href="./artigo.html?id=revisao-aposentadoria-direito-atrasados" class="service-link">Ler
+                            artigo completo &rarr;</a>
+                    </article>
+
+                    <!-- Artigo 6: Pensão por Morte -->
+                    <article class="service-card article-card" data-category="pensao-morte">
+                        <div class="article-thumb-wrapper">
+                            <img src="./assets/conheca-lobby.png" alt="Pensão por Morte e União Estável"
+                                class="article-thumb" loading="lazy">
+                            <span class="article-category-badge">Pensão por Morte</span>
+                        </div>
+                        <div class="article-meta">
+                            <time datetime="2026-10-12">12 Out 2026</time>
+                            <span class="meta-separator">•</span>
+                            <span class="reading-time">4 min de leitura</span>
+                        </div>
+                        <h3 class="service-title">Pensão por morte e união estável: como comprovar vínculo sem certidão
+                            de casamento</h3>
+                        <p class="service-summary">
+                            As exigências documentais do INSS para comprovar união de fato, dependência econômica e
+                            evitar que o benefício seja negado de plano.
+                        </p>
+                        <a href="./artigo.html?id=pensao-morte-uniao-estavel-comprovacao" class="service-link">Ler
+                            artigo completo &rarr;</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SEÇÃO 3: CTA PARA AGENDAMENTO              -->
+        <!-- ========================================== -->
+        <section class="section-cta-agendamento">
+            <div class="container">
+                <div class="cta-box">
+                    <h2 class="cta-title">Ficou com alguma dúvida sobre o seu benefício?</h2>
+                    <p class="cta-subtitle">
+                        A legislação previdenciária possui prazos e detalhes decisivos. Agende uma conversa direta com
+                        nossa equipe para avaliar sua situação.
+                    </p>
+                    <div class="cta-actions">
+                        <a href="#section-agendamento" class="btn-cta btn-primary">Agendar Consulta Online</a>
+                        <a href="https://wa.me/5562984139595?text=Ol%C3%A1%2C%20li%20os%20artigos%20do%20site%20e%20gostaria%20de%20esclarecer%20uma%20d%C3%BAvida%20sobre%20meu%20caso."
+                            class="btn-cta btn-secondary" target="_blank" rel="noopener noreferrer">
+                            Falar pelo WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================== -->
+    <!-- MODAL DE AGENDAMENTO                       -->
+    <!-- ========================================== -->
+    <section id="section-agendamento" class="section-agendamento" aria-hidden="true">
+        <div class="form-wrapper">
+            <!-- Botão Fechar (X) -->
+            <button type="button" class="close-appointment-modal"
+                aria-label="Fechar janela de agendamento">&times;</button>
+
+            <div class="section-header">
+                <h2 class="section-title">Agende sua Consulta Jurídica</h2>
+                <p class="section-description">
+                    Preencha os dados abaixo para reservar um horário com nossa equipe especializada.
+                </p>
+            </div>
+
+            <form id="appointment-form" class="form-appointment" novalidate>
+                <!-- Nome Completo -->
+                <div class="form-group">
+                    <label for="client-name">Nome Completo *</label>
+                    <input type="text" id="client-name" name="clientName" placeholder="Ex: Carlos Eduardo de Oliveira"
+                        required autocomplete="name">
+                </div>
+
+                <!-- E-mail e Telefone em Linha -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="client-email">E-mail *</label>
+                        <input type="email" id="client-email" name="clientEmail" placeholder="seuemail@exemplo.com"
+                            required autocomplete="email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="client-phone">Telefone / WhatsApp *</label>
+                        <input type="tel" id="client-phone" name="clientPhone" placeholder="(14) 99999-9999" required
+                            autocomplete="tel">
+                    </div>
+                </div>
+
+                <!-- Seleção do Serviço -->
+                <div class="form-group">
+                    <label for="client-service">Serviço Desejado *</label>
+                    <select id="client-service" name="serviceId" required>
+                        <option value="" disabled selected>Selecione uma especialidade...</option>
+                        <option value="aposentadorias">Aposentadorias</option>
+                        <option value="bpc-loas">Benefícios Assistenciais ao Idoso e Deficiente (BPC - LOAS)</option>
+                        <option value="auxilio-doenca">Auxílio doença e acidente</option>
+                        <option value="pensao-morte">Pensão por morte</option>
+                        <option value="auxilio-reclusao">Auxílio reclusão</option>
+                        <option value="revisao-aposentadoria">Revisões de aposentadorias</option>
+                        <option value="planejamento-previdenciario">Planejamento previdenciário</option>
+                        <option value="mandado-seguranca">Mandado de segurança para destravar processo administrativo no
+                            INSS</option>
+                    </select>
+                </div>
+
+                <!-- Data e Horário -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="appointment-date">Data Pretendida *</label>
+                        <input type="date" id="appointment-date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointment-time">Horário Disponível (Brasília) *</label>
+                        <select id="appointment-time" name="timeSlot" required>
+                            <option value="" disabled selected>Escolha um horário...</option>
+                            <option value="09:00">09:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:00">11:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Mensagem Opcional -->
+                <div class="form-group">
+                    <label for="client-message">Mensagem ou Breve Resumo do Caso (Opcional)</label>
+                    <textarea id="client-message" name="message" rows="4"
+                        placeholder="Descreva sucintamente sua situação ou dúvida sobre o INSS..."></textarea>
+                </div>
+
+                <!-- Botão de Envio -->
+                <button type="submit" id="btn-submit-appointment" class="btn-cta btn-submit">
+                    Solicitar Agendamento
+                </button>
+            </form>
+
+            <!-- Fallback de Resiliência para WhatsApp -->
+            <div id="whatsapp-fallback-box" class="fallback-box" hidden>
+                <div class="fallback-content">
+                    <h4>Falha na conexão momentânea</h4>
+                    <p>Não foi possível salvar seu agendamento no sistema. Para não perder seu horário, conclua pelo
+                        WhatsApp:</p>
+                    <a id="whatsapp-fallback-link" href="#" target="_blank" rel="noopener noreferrer"
+                        class="btn-cta btn-whatsapp-fallback">
+                        Enviar agendamento via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- RODAPÉ INSTITUCIONAL COM MAPA E CONTATOS   -->
+    <!-- ========================================== -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <!-- Coluna 1: Marca e Endereço -->
+            <div class="footer-col footer-about">
+                <img class="img-logo-footer" src="./assets/logo-img.jpg"
+                    alt="Isaac Araujo - Advocacia & Assessoria Jurídica">
+                <p class="footer-tagline">Advocacia &amp; Assessoria Jurídica com excelência técnica e compromisso ético
+                    na defesa dos seus direitos.</p>
+
+                <ul class="footer-contact-list">
+                    <li>
+                        <img src="./assets/endereco.png" alt="Endereço" class="contact-icon">
+                        <span>Av. Almirante Saldanha, 238 - Jussara-GO</span>
+                    </li>
+                    <li>
+                        <img src="./assets/endereco.png" alt="Endereço Confresa" class="contact-icon">
+                        <span>Escritório de Confresa - MT, n.º 00</span>
+                    </li>
+                    <li>
+                        <img src="./assets/telefone.png" alt="Telefone" class="contact-icon">
+                        <a href="tel:+556233730000">(62) 3373-0000</a>
+                    </li>
+                    <li>
+                        <img src="./assets/email.png" alt="E-mail" class="contact-icon">
+                        <a href="mailto:isaacaraujoadv@gmail.com">isaacaraujoadv@gmail.com</a>
+                    </li>
+                </ul>
+
+                <div class="footer-social-links">
+                    <a href="https://wa.me/5562984139595" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp da Isaac Araujo Advocacia">
+                        <img src="./assets/whtas.png" alt="Ícone WhatsApp" class="social-icon">
+                    </a>
+                    <a href="https://www.instagram.com/isaac_araujo_advocacia/" target="_blank"
+                        rel="noopener noreferrer" aria-label="Instagram da Isaac Araujo Advocacia">
+                        <img src="./assets/instagram.jpg" alt="Ícone Instagram" class="social-icon">
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Navegação Rápida -->
+            <div class="footer-col footer-nav">
+                <h4 class="footer-heading">Navegação</h4>
+                <ul class="footer-links">
+                    <li><a href="./index.html">Início</a></li>
+                    <li><a href="./servicos.html">Nossos Serviços</a></li>
+                    <li><a href="./sobre.html">Sobre o Dr. Isaac Araujo</a></li>
+                    <li><a href="#section-agendamento">Agendar Horário</a></li>
+                </ul>
+            </div>
+
+            <!-- Coluna 3: Mapas Localizadores -->
+            <div class="footer-col footer-map">
+                <h4 class="footer-heading">Localizações</h4>
+
+                <div class="footer-locations-list">
+                    <div class="footer-location-block">
+                        <h5 class="footer-location-title">Jussara-GO</h5>
+                        <p class="footer-location-address">Av. Almirante Saldanha, 238 - Jussara-GO</p>
+                        <div class="map-responsive">
+                            <iframe title="Localização do Escritório Dr. Isaac Araujo em Jussara-GO"
+                                src="https://www.google.com/maps?q=-15.866375,-50.8694658&hl=pt-BR&z=17&output=embed"
+                                width="100%" height="155" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+
+                    <div class="footer-location-block">
+                        <h5 class="footer-location-title">Confresa-MT</h5>
+                        <p class="footer-location-address">Unidade de Atendimento — Confresa-MT</p>
+                        <div class="map-responsive">
+                            <iframe title="Localização do Escritório Dr. Isaac Araujo em Confresa-MT"
+                                src="https://www.google.com/maps?q=Confresa,MT&hl=pt-BR&z=15&output=embed" width="100%"
+                                height="155" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Barra de Direitos Autorais -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <div class="footer-bottom-left">
+                    <img src="./assets/favicon-logo.png" alt="Logo Isaac Araujo" class="footer-bottom-favicon">
+                    <span class="footer-bottom-text">Isaac Araujo — Advocacia &amp; Assessoria Jurídica &nbsp; ©
+                        2021-2026. &nbsp; Todos os direitos reservados.</span>
+                </div>
+                <span class="footer-bottom-meta">Jussara-GO &emsp; | &emsp; Confresa-MT</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Container de Toasts para Alertas e Feedbacks Acessíveis -->
+    <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+    <!-- Script Modular do Frontend Público -->
+    <script type="module" src="./public-app.js"></script>
+
+    <!-- Lightbox Modal para Ampliar Imagens -->
+    <div id="image-modal" class="image-modal" hidden>
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modal-img" alt="Imagem ampliada">
+    </div>
+</body>
+
+</html>

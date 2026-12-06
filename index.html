@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Advocacia e assessoria jurídica nas comarcas de Jussara-GO e Confresa-MT com o Dr. Isaac Araujo (OAB/GO 56.601). Advocacia especializada em Direito Previdenciário, aposentadoria rural e urbana, BPC/LOAS e pensão por morte.">
+  <meta name="theme-color" content="#0E1726">
+
+  <title>Advogado em Jussara-GO e Confresa-MT | Isaac Araujo Advocacia</title>
+  <link rel="shortcut icon" href="./assets/favicon-logo.png?v=2" type="image/png">
+  <link rel="icon" href="./assets/favicon-logo.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="./assets/favicon-logo.png?v=2"> <!-- PWA Manifest & Folha de Estilos Central -->
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles.css">
+
+  <!-- Tipografia: PT Serif via Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Tela de Carregamento / Preloader com Logo -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-container">
+      <div class="preloader-ring"></div>
+      <img src="./assets/favicon-logo.png" alt="Isaac Araujo - Advocacia & Assessoria Jurídica" class="preloader-logo">
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- BARRA DE NAVEGAÇÃO INSTITUCIONAL           -->
+  <!-- ========================================== -->
+  <nav class="navbar" aria-label="Navegação Principal">
+    <div class="nav-container">
+      <a href="./index.html" class="nav-brand" aria-label="Página Inicial - Isaac Araujo Advocacia">
+        <img src="./assets/logo-img.jpg" alt="Isaac Araujo - Advocacia & Assessoria Jurídica" class="nav-logo">
+      </a>
+
+      <!-- Botão Acessível para Menu Mobile -->
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+        aria-label="Abrir menu de navegação">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+
+      <div id="nav-menu" class="nav-links">
+        <a href="./index.html" class="nav-link">Início</a>
+        <a href="./servicos.html" class="nav-link">Serviços</a>
+        <a href="./artigos.html" class="nav-link">Artigos</a>
+        <a href="./sobre.html" class="nav-link">Sobre</a>
+        <a href="#section-agendamento" class="btn-cta btn-nav">Agendar Consulta</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========================================== -->
+  <!-- HERO HEADER / APRESENTAÇÃO PRINCIPAL       -->
+  <!-- ========================================== -->
+  <header class="hero-header">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-badge">Jussara-GO &amp; Confresa-MT &bull; Isaac Araujo Advocacia</span>
+      <h1 class="hero-title">Advocacia e assessoria jurídica nas comarcas de Jussara-GO e Confresa-MT. Advocacia
+        especializada em direito previdenciário</h1>
+      <p class="hero-subtitle">
+        Orientação jurídica clara e humanizada em Direito Previdenciário, com atendimento facilitado para você e sua
+        família.
+      </p>
+      <div class="hero-actions">
+        <a href="#section-agendamento" class="btn-cta btn-primary">Agendar atendimento</a>
+        <a href="https://wa.me/5562984139595?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20o%20escrit%C3%B3rio%20Isaac%20Araujo%20Advocacia."
+          class="btn-cta btn-secondary" target="_blank" rel="noopener noreferrer">
+          Chamar no WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================================== -->
+    <!-- SEÇÃO DE SERVIÇOS (8 CARDS OBRIGATÓRIOS)  -->
+    <!-- ========================================== -->
+    <section id="section-servicos" class="section-assuntos">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Assuntos em que podemos lhe ajudar</h2>
+          <p class="section-description">
+            Soluções jurídicas personalizadas para cada etapa do seu histórico previdenciário junto ao INSS.
+          </p>
+        </div>
+
+        <div id="services-grid" class="container-assuntos">
+
+          <!-- Card 1: Aposentadoria Rural / Urbano -->
+          <article class="assuntos service-card" data-service-id="aposentadorias">
+            <div class="service-icon-wrapper">
+              <img src="./assets/aposentadoria.png" alt="Ícone de Aposentadoria Rural e Urbana" class="service-icon"
+                loading="lazy">
+            </div>
+            <h3 class="service-title">Aposentadoria Rural / Urbano</h3>
+            <p class="service-summary">
+              Orientação e análise do tempo de trabalho rural e urbano para requerimento e revisão de aposentadoria.
+            </p>
+            <a href="./servicos.html?servico=aposentadorias" class="service-link">Ver artigos e detalhes &rarr;</a>
+          </article>
+
+          <!-- Card 2: BPC LOAS -->
+          <article class="assuntos service-card" data-service-id="bpc-loas">
+            <div class="service-icon-wrapper">
+              <img src="./assets/beneficios.png" alt="Ícone de BPC LOAS" class="service-icon" loading="lazy">
+            </div>
+            <h3 class="service-title">BPC LOAS</h3>
+            <p class="service-summary">
+              Suporte para benefício assistencial ao idoso com 65 anos ou mais ou pessoa com deficiência.
+            </p>
+            <a href="./servicos.html?servico=bpc-loas" class="service-link">Ver artigos e detalhes &rarr;</a>
+          </article>
+
+          <!-- Card 3: Pensão por Morte Urbano / Rural -->
+          <article class="assuntos service-card" data-service-id="pensao-morte">
+            <div class="service-icon-wrapper">
+              <img src="./assets/pensao-morte.png" alt="Ícone de Pensão por Morte Urbana e Rural" class="service-icon"
+                loading="lazy">
+            </div>
+            <h3 class="service-title">Pensão por Morte Urbano / Rural</h3>
+            <p class="service-summary">
+              Acompanhamento jurídico para dependentes de segurados urbanos e rurais falecidos.
+            </p>
+            <a href="./servicos.html?servico=pensao-morte" class="service-link">Ver artigos e detalhes &rarr;</a>
+          </article>
+
+          <!-- Card 4: Pensão por Morte -->
+          <article class="assuntos service-card" data-service-id="pensao-morte">
+            <div class="service-icon-wrapper">
+              <img src="./assets/pensao-morte.png" alt="Ícone de Pensão por Morte" class="service-icon" loading="lazy">
+            </div>
+            <h3 class="service-title">Pensão por morte</h3>
+            <p class="service-summary">
+              Garantia do benefício previdenciário destinado aos dependentes de segurados falecidos.
+            </p>
+            <a href="./servicos.html?servico=pensao-morte" class="service-link">Ver artigos e detalhes &rarr;</a>
+          </article>
+
+          <!-- Card 5: Auxílio Reclusão -->
+          <article class="assuntos service-card" data-service-id="auxilio-reclusao">
+            <div class="service-icon-wrapper">
+              <img src="./assets/auxilio-reclusao.png" alt="Ícone de Auxílio Reclusão" class="service-icon"
+                loading="lazy">
+            </div>
+            <h3 class="service-title">Auxílio reclusão</h3>
+            <p class="service-summary">
+              Suporte legal e estruturação de pedidos de benefício para dependentes de segurados de baixa renda.
+            </p>
+            <a href="./servicos.html?servico=auxilio-reclusao" class="service-link">Ver artigos e detalhes &rarr;</a>
+          </article>
+
+          <!-- Card 6: Revisão de Aposentadoria -->
+          <article class="assuntos service-card" data-service-id="revisao-aposentadoria">
+            <div class="service-icon-wrapper">
+              <img src="./assets/revisao-aposentadoria.png" alt="Ícone de Revisões de Aposentadorias"
+                class="service-icon" loading="lazy">
+            </div>
+            <h3 class="service-title">Revisões de aposentadorias</h3>
+            <p class="service-summary">
+              Auditoria de concessões passadas com objetivo de corrigir erros de cálculo e elevar o valor mensal.
+            </p>
+            <a href="./servicos.html?servico=revisao-aposentadoria" class="service-link">Ver artigos e detalhes
+              &rarr;</a>
+          </article>
+
+          <!-- Card 7: Planejamento Previdenciário -->
+          <article class="assuntos service-card" data-service-id="planejamento-previdenciario">
+            <div class="service-icon-wrapper">
+              <img src="./assets/planejmaneto-social.png" alt="Ícone de Planejamento Previdenciário"
+                class="service-icon" loading="lazy">
+            </div>
+            <h3 class="service-title">Planejamento previdenciário</h3>
+            <p class="service-summary">
+              Estudo preventivo e financeiro para planejar o momento correto e o valor ideal da aposentadoria.
+            </p>
+            <a href="./servicos.html?servico=planejamento-previdenciario" class="service-link">Ver artigos e detalhes
+              &rarr;</a>
+          </article>
+
+          <!-- Card 8: Mandado de Segurança -->
+          <article class="assuntos service-card" data-service-id="mandado-seguranca">
+            <div class="service-icon-wrapper">
+              <img src="./assets/Mandado-seguranca.png" alt="Ícone de Mandado de Segurança" class="service-icon"
+                loading="lazy">
+            </div>
+            <h3 class="service-title">Mandado de segurança para destravar processo administrativo no INSS</h3>
+            <p class="service-summary">
+              Ação judicial rápida para compelir o INSS a cumprir prazos legais em pedidos que estão parados.
+            </p>
+            <a href="./servicos.html?servico=mandado-seguranca" class="service-link">Ver artigos e detalhes &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- SEÇÃO SOBRE: ADVOGADO FUNDADOR             -->
+    <!-- ========================================== -->
+    <section id="section-sobre-resumo" class="section-sobre">
+      <div class="container sobre-container">
+        <div class="sobre-media">
+          <img class="img-advogado" src="./assets/isaac-araujo.jpg"
+            alt="Dr. Isaac Araujo - Isaac Araujo Advocacia & Assessoria Jurídica" loading="lazy">
+        </div>
+        <div class="sobre-text">
+          <span class="badge-destaque">Advogado Titular</span>
+          <h2>Dr. Isaac Araujo</h2>
+          <p class="oab-badge">OAB/GO 56.601</p>
+          <p class="sobre-descricao">
+            O <strong>Dr. Isaac Araujo</strong> é advogado titular da <strong>Isaac Araujo — Advocacia &amp; Assessoria
+              Jurídica</strong>, em Jussara-GO, com atuação dedicada à defesa dos direitos dos segurados da Previdência
+            Social e à assessoria jurídica completa. Com foco estratégico em concessões, revisões e planejamentos, sua
+            prática combina rigor técnico e atendimento próximo.
+          </p>
+          <p class="sobre-descricao">
+            À frente do escritório na Av. Almirante Saldanha, em Jussara-GO, oferece atendimento presencial e digital
+            com clareza, ética e agilidade para garantir o melhor benefício ao segurado e à sua família.
+          </p>
+          <div class="sobre-actions">
+            <a href="./sobre.html" class="btn-cta btn-primary">Conhecer Nossa História</a>
+            <a href="#section-agendamento" class="btn-cta btn-secondary">Agendar Atendimento</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Galeria: Conheça Nosso Escritório -->
+      <div class="container office-showcase">
+        <div class="section-header">
+          <h3 class="section-title">Conheça Nossa Estrutura</h3>
+          <p class="section-description">
+            Um ambiente planejado para oferecer sigilo, conforto e excelência no seu atendimento presencial em
+            Jussara-GO ou digital.
+          </p>
+        </div>
+
+        <div class="office-gallery">
+          <figure class="office-card">
+            <img src="./assets/conheca-fachada.png" alt="Fachada da Isaac Araujo Advocacia & Assessoria Jurídica"
+              class="office-img" loading="lazy">
+            <figcaption class="office-caption">Fachada — Av. Almirante Saldanha, Jussara-GO</figcaption>
+          </figure>
+
+          <figure class="office-card">
+            <img src="./assets/conheca-lobby.png" alt="Recepção da Isaac Araujo Advocacia & Assessoria Jurídica"
+              class="office-img" loading="lazy">
+            <figcaption class="office-caption">Recepção e Atendimento ao Segurado</figcaption>
+          </figure>
+
+          <figure class="office-card">
+            <img src="./assets/conheca-escritorio.png" alt="Sala de Atendimento da Isaac Araujo Advocacia"
+              class="office-img" loading="lazy">
+            <figcaption class="office-caption">Sala de Reuniões e Assessoria Jurídica</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- MODAL DE AGENDAMENTO                       -->
+    <!-- ========================================== -->
+    <section id="section-agendamento" class="section-agendamento" aria-hidden="true">
+      <div class="form-wrapper">
+        <button type="button" class="close-appointment-modal" aria-label="Fechar janela de agendamento">&times;</button>
+
+        <div class="section-header">
+          <h2 class="section-title">Agende sua Consulta Jurídica</h2>
+          <p class="section-description">
+            Escolha o serviço desejado, a data e o melhor horário disponível para receber atendimento especializado.
+          </p>
+        </div>
+
+        <form id="appointment-form" class="form-appointment" novalidate>
+          <div class="form-group">
+            <label for="client-name">Nome Completo *</label>
+            <input type="text" id="client-name" name="clientName" placeholder="Ex: Carlos Eduardo de Oliveira" required
+              autocomplete="name">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="client-phone">Telefone / WhatsApp *</label>
+              <input type="tel" id="client-phone" name="clientPhone" placeholder="(62) 98413-9595" required
+                autocomplete="tel">
+            </div>
+
+            <div class="form-group">
+              <label for="client-email">E-mail (Opcional)</label>
+              <input type="email" id="client-email" name="clientEmail" placeholder="Opcional" autocomplete="email">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="client-service">Tipo de Serviço (Opcional)</label>
+            <select id="client-service" name="serviceId">
+              <option value="" selected>Não sei informar / Prefiro conversar</option>
+              <option value="aposentadorias">Aposentadoria Rural / Urbano</option>
+              <option value="bpc-loas">BPC LOAS</option>
+              <option value="pensao-morte">Pensão por Morte Urbano / Rural</option>
+              <option value="auxilio-doenca">Auxílio doença e acidente</option>
+              <option value="auxilio-reclusao">Auxílio reclusão</option>
+              <option value="revisao-aposentadoria">Revisões de aposentadorias</option>
+              <option value="planejamento-previdenciario">Planejamento previdenciário</option>
+              <option value="mandado-seguranca">Mandado de segurança para destravar processo administrativo no INSS
+              </option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="appointment-date">Data Pretendida *</label>
+              <input type="date" id="appointment-date" name="date" required>
+            </div>
+
+            <div class="form-group">
+              <label for="appointment-time">Horário Disponível (Brasília) *</label>
+              <select id="appointment-time" name="timeSlot" required>
+                <option value="" disabled selected>Escolha um horário...</option>
+                <option value="09:00">09:00</option>
+                <option value="10:00">10:00</option>
+                <option value="11:00">11:00</option>
+                <option value="14:00">14:00</option>
+                <option value="15:00">15:00</option>
+                <option value="16:00">16:00</option>
+                <option value="17:00">17:00</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="client-message">Mensagem ou Breve Resumo do Caso (Opcional)</label>
+            <textarea id="client-message" name="message" rows="4"
+              placeholder="Se quiser, conte brevemente o que você precisa (não é obrigatório)."></textarea>
+          </div>
+
+          <button type="submit" id="btn-submit-appointment" class="btn-cta btn-submit">
+            Solicitar Agendamento
+          </button>
+        </form>
+
+        <div id="whatsapp-fallback-box" class="fallback-box" hidden>
+          <div class="fallback-content">
+            <h4>Falha na conexão momentânea</h4>
+            <p>Não foi possível salvar seu agendamento no sistema. Para não perder seu horário, clique no botão abaixo
+              para concluir diretamente pelo nosso canal oficial de atendimento via WhatsApp:</p>
+            <a id="whatsapp-fallback-link" href="#" target="_blank" rel="noopener noreferrer"
+              class="btn-cta btn-whatsapp-fallback">
+              Enviar agendamento via WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================== -->
+  <!-- RODAPÉ INSTITUCIONAL COM MAPA E CONTATOS   -->
+  <!-- ========================================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <!-- Coluna 1: Marca e Endereço -->
+      <div class="footer-col footer-about">
+        <img class="img-logo-footer" src="./assets/logo-img.jpg" alt="Isaac Araujo - Advocacia & Assessoria Jurídica">
+        <p class="footer-tagline">Advocacia &amp; Assessoria Jurídica com excelência técnica e compromisso ético
+          na defesa dos seus direitos.</p>
+
+        <ul class="footer-contact-list">
+          <li>
+            <img src="./assets/endereco.png" alt="Endereço" class="contact-icon">
+            <span>Av. Almirante Saldanha, 238 - Jussara-GO</span>
+          </li>
+          <li>
+            <img src="./assets/endereco.png" alt="Endereço Confresa" class="contact-icon">
+            <span>Escritório de Confresa - MT, n.º 00</span>
+          </li>
+          <li>
+            <img src="./assets/telefone.png" alt="Telefone" class="contact-icon">
+            <a href="tel:+556233730000">(62) 3373-0000</a>
+          </li>
+          <li>
+            <img src="./assets/email.png" alt="E-mail" class="contact-icon">
+            <a href="mailto:isaacaraujoadv@gmail.com">isaacaraujoadv@gmail.com</a>
+          </li>
+        </ul>
+
+        <div class="footer-social-links">
+          <a href="https://wa.me/5562984139595" target="_blank" rel="noopener noreferrer"
+            aria-label="WhatsApp da Isaac Araujo Advocacia">
+            <img src="./assets/whtas.png" alt="Ícone WhatsApp" class="social-icon">
+          </a>
+          <a href="https://www.instagram.com/isaac_araujo_advocacia/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram da Isaac Araujo Advocacia">
+            <img src="./assets/instagram.jpg" alt="Ícone Instagram" class="social-icon">
+          </a>
+        </div>
+      </div>
+
+      <!-- Coluna 2: Navegação Rápida -->
+      <div class="footer-col footer-nav">
+        <h4 class="footer-heading">Navegação</h4>
+        <ul class="footer-links">
+          <li><a href="./index.html">Início</a></li>
+          <li><a href="./servicos.html">Nossos Serviços</a></li>
+          <li><a href="./sobre.html">Sobre o Dr. Isaac Araujo</a></li>
+          <li><a href="#section-agendamento">Agendar Horário</a></li>
+        </ul>
+      </div>
+
+      <!-- Coluna 3: Mapas Localizadores -->
+      <div class="footer-col footer-map">
+        <h4 class="footer-heading">Localizações</h4>
+
+        <div class="footer-locations-list">
+          <div class="footer-location-block">
+            <h5 class="footer-location-title">Jussara-GO</h5>
+            <p class="footer-location-address">Av. Almirante Saldanha, 238 - Jussara-GO</p>
+            <div class="map-responsive">
+              <iframe title="Localização do Escritório Dr. Isaac Araujo em Jussara-GO"
+                src="https://www.google.com/maps?q=-15.866375,-50.8694658&hl=pt-BR&z=17&output=embed" width="100%"
+                height="155" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <div class="footer-location-block">
+            <h5 class="footer-location-title">Confresa-MT</h5>
+            <p class="footer-location-address">Unidade de Atendimento — Confresa-MT</p>
+            <div class="map-responsive">
+              <iframe title="Localização do Escritório Dr. Isaac Araujo em Confresa-MT"
+                src="https://www.google.com/maps?q=Confresa,MT&hl=pt-BR&z=15&output=embed" width="100%" height="155"
+                style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Barra de Direitos Autorais -->
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <div class="footer-bottom-left">
+          <img src="./assets/favicon-logo.png" alt="Logo Isaac Araujo" class="footer-bottom-favicon">
+          <span class="footer-bottom-text">Isaac Araujo — Advocacia &amp; Assessoria Jurídica &nbsp; © 2021-2026. &nbsp;
+            Todos os direitos reservados.</span>
+        </div>
+        <span class="footer-bottom-meta">Jussara-GO &emsp; | &emsp; Confresa-MT</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Container de Toasts para Alertas e Feedbacks Acessíveis -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Script Modular do Frontend Público -->
+  <script type="module" src="./public-app.js"></script>
+
+  <!-- Lightbox Modal para Ampliar Imagens -->
+  <div id="image-modal" class="image-modal" hidden>
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modal-img" alt="Imagem ampliada">
+  </div>
+</body>
+
+</html>
