@@ -479,6 +479,11 @@
     <!-- Container de Toasts para Alertas e Feedbacks Acessíveis -->
     <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
+    <!-- Conexão com o Firebase Firestore -->
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+    <script src="./firestore-config.js"></script>
+
     <!-- Script Modular do Frontend Público -->
     <script type="module" src="./public-app.js"></script>
 
@@ -487,9 +492,6 @@
         <span class="modal-close">&times;</span>
         <img class="modal-content" id="modal-img" alt="Imagem ampliada">
     </div>
-
-    <!-- Script Modular do Frontend Público -->
-    <script type="module" src="./public-app.js"></script>
 
 </body>
 
